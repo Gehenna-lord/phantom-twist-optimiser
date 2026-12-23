@@ -1,0 +1,54 @@
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# IDE / tooling
+.idea/
+.vscode/
+.claude/
+
+# Downloaded datasets (fetch with: python phantom_twist_lpips.py --download-backgrounds)
+data/miniplaces/
+data/miniplaces_raw/
+
+# Generated output
+data/test_renders/
+data/winner_renders/
+best_design.npz
+phantom_twist_optimized.FCStd
+*.FCBak
+*.log
+!runs/v3_confirm.log
+runs/*
+!runs/v3/
+!runs/v3_confirm.log
+
+# Large / third-party files not redistributed
+docs/p196.pdf
+*.tar.gz
+*.zip
+
+# Duplicate checkpoint (byte-identical to stage1_checkpoint.npz)
+stage1_checkpoint_session4_22designs.npz
+
+# Design-canvas viewer files (depend on a support.js that is not part of this repo)
+Main.dc.html
+Specs.dc.html
+canvas.json
+
+# Stale lockfile (predates torch/lpips deps); regenerate with `uv lock`
+uv.lock

@@ -1,0 +1,58 @@
+PATCHED stage-1 confirmation: 1000 samples, seed=7
+checkpoint -> runs/v3/stage1_1000_seed7.npz
+  FEASIBLE #1 at sample 15: contrast=0.047112 mass=21.58 CM=25.03
+  FEASIBLE #2 at sample 43: contrast=0.051171 mass=35.94 CM=31.82
+  [  50/1000] feasible=2 rej=21 cwfail=27 valfail=0 | 116 s, 2.32 s/sample, ETA 37 min
+  [ 100/1000] feasible=2 rej=47 cwfail=51 valfail=0 | 197 s, 1.97 s/sample, ETA 30 min
+  FEASIBLE #3 at sample 112: contrast=0.053140 mass=20.57 CM=47.35
+  [ 150/1000] feasible=3 rej=73 cwfail=74 valfail=0 | 292 s, 1.95 s/sample, ETA 28 min
+  FEASIBLE #4 at sample 189: contrast=0.051752 mass=24.82 CM=21.84
+  [ 200/1000] feasible=4 rej=98 cwfail=97 valfail=1 | 447 s, 2.23 s/sample, ETA 30 min
+  FEASIBLE #5 at sample 218: contrast=0.056443 mass=24.23 CM=25.46
+  [ 250/1000] feasible=5 rej=117 cwfail=127 valfail=1 | 642 s, 2.57 s/sample, ETA 32 min
+  [ 300/1000] feasible=5 rej=132 cwfail=162 valfail=1 | 823 s, 2.74 s/sample, ETA 32 min
+  [ 350/1000] feasible=5 rej=154 cwfail=190 valfail=1 | 1077 s, 3.08 s/sample, ETA 33 min
+  FEASIBLE #6 at sample 362: contrast=0.039330 mass=21.64 CM=43.63
+  [ 400/1000] feasible=6 rej=180 cwfail=213 valfail=1 | 1232 s, 3.08 s/sample, ETA 31 min
+  FEASIBLE #7 at sample 403: contrast=0.052142 mass=22.38 CM=27.49
+  FEASIBLE #8 at sample 406: contrast=0.075200 mass=29.30 CM=26.17
+  FEASIBLE #9 at sample 421: contrast=0.049934 mass=20.51 CM=31.81
+  [ 450/1000] feasible=9 rej=198 cwfail=241 valfail=2 | 1472 s, 3.27 s/sample, ETA 30 min
+  FEASIBLE #10 at sample 499: contrast=0.055742 mass=37.73 CM=57.72
+  [ 500/1000] feasible=10 rej=214 cwfail=273 valfail=3 | 1766 s, 3.53 s/sample, ETA 29 min
+  FEASIBLE #11 at sample 538: contrast=0.054389 mass=30.67 CM=26.37
+  FEASIBLE #12 at sample 542: contrast=0.062805 mass=24.82 CM=27.46
+  [ 550/1000] feasible=12 rej=239 cwfail=294 valfail=5 | 1977 s, 3.59 s/sample, ETA 27 min
+  FEASIBLE #13 at sample 574: contrast=0.045878 mass=19.21 CM=48.51
+  [ 600/1000] feasible=13 rej=266 cwfail=316 valfail=5 | 2160 s, 3.60 s/sample, ETA 24 min
+  [ 650/1000] feasible=13 rej=293 cwfail=337 valfail=7 | 2433 s, 3.74 s/sample, ETA 22 min
+  FEASIBLE #14 at sample 651: contrast=0.062699 mass=24.88 CM=29.97
+  [ 700/1000] feasible=14 rej=319 cwfail=360 valfail=7 | 2559 s, 3.66 s/sample, ETA 18 min
+  [ 750/1000] feasible=14 rej=344 cwfail=384 valfail=8 | 2803 s, 3.74 s/sample, ETA 16 min
+  FEASIBLE #15 at sample 782: contrast=0.048563 mass=22.90 CM=38.77
+  [ 800/1000] feasible=15 rej=364 cwfail=413 valfail=8 | 3093 s, 3.87 s/sample, ETA 13 min
+  FEASIBLE #16 at sample 816: contrast=0.053234 mass=25.90 CM=39.90
+  FEASIBLE #17 at sample 830: contrast=0.047479 mass=25.39 CM=58.73
+  FEASIBLE #18 at sample 840: contrast=0.062978 mass=32.81 CM=30.81
+  [ 850/1000] feasible=18 rej=386 cwfail=438 valfail=8 | 3436 s, 4.04 s/sample, ETA 10 min
+  FEASIBLE #19 at sample 897: contrast=0.059575 mass=25.84 CM=32.51
+  [ 900/1000] feasible=19 rej=403 cwfail=470 valfail=8 | 3720 s, 4.13 s/sample, ETA 7 min
+  FEASIBLE #20 at sample 906: contrast=0.054302 mass=24.53 CM=34.39
+  FEASIBLE #21 at sample 917: contrast=0.048278 mass=22.42 CM=43.60
+  [ 950/1000] feasible=21 rej=423 cwfail=497 valfail=9 | 3981 s, 4.19 s/sample, ETA 3 min
+  FEASIBLE #22 at sample 960: contrast=0.055542 mass=30.39 CM=23.58
+  FEASIBLE #23 at sample 969: contrast=0.041508 mass=21.05 CM=56.10
+  FEASIBLE #24 at sample 974: contrast=0.044566 mass=22.08 CM=48.44
+  FEASIBLE #25 at sample 983: contrast=0.039611 mass=22.38 CM=40.19
+
+==============================================================
+  PATCHED STAGE 1 -- 1000 samples, seed=7
+==============================================================
+feasible = 25   (2.50% yield)
+rej=445  cwfail=521  valfail=9
+total 4239.0 s (70.6 min)   4.239 s/sample
+solve_counterweights: 4233.7 s (99.9%) over 555 calls, 7.628 s/call
+valfail first-listed violations: {'(7*)': 9}
+contrast: min=0.039330 mean=0.052535 max=0.075200
+mass:     min=19.21  mean=25.36  max=37.73 g
+saved -> runs/v3/stage1_1000_seed7.npz
